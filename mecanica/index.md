@@ -155,6 +155,8 @@ Transparències de la teoria [amb notes explicatives](problemes/8P_slides_with_n
 
 [Transparències de suport](problemes/12P_slides.pdf)
 
+[Exercici extra de la politja amb massa de 2.5 kg penjant](problemes/12P_extra.pdf)
+
 <!--
 
 ## 12P: Teoremes vectorials III
