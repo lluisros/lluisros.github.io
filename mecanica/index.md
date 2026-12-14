@@ -33,7 +33,7 @@ Benvinguts! En aquesta pàgina hi trobareu material relatiu als grups G30 i G50 
 | [4P: Composició de moviments](#4p-composició-de-moviments) | [10P: Geometria de masses](#10p-geometria-de-masses) |
 | [5P: CSR 3D](#5p-cinemàtica-del-sòlid-rígid-3d)        | [11P: Teoremes vectorials I](#11p-teoremes-vectorials-i) |
 | [6P: CSR 2D + Cinemàtica de vehicles](#6p-csr-2d--cinemàtica-de-vehicles)                    | [12P: Teoremes vectorials II](#12p-teoremes-vectorials-ii) |
-| [7P: Exercicis globals de cinemàtica](#7p-exercicis-globals-de-cinemàtica) | 14P: Teoremes vectorials III |
+| [7P: Exercicis globals de cinemàtica](#7p-exercicis-globals-de-cinemàtica) | [14P: Teoremes vectorials III](#14p-teoremes-vectorials-iii) |
 | Examen Parcial: 27 octubre, 11:00   | 15P: Teoremes vectorials IV |
 
 
