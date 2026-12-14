@@ -163,9 +163,8 @@ Transparències de la teoria [amb notes explicatives](problemes/8P_slides_with_n
 
 [Enunciats](problemes/14P_enunciats.pdf) + [Solucions 14P](problemes/14P_sols.pdf)
 
-<!--
 
-[Transparències de suport](problemes/12P_slides.pdf) - Actualitzat 21 MAIG 19:23. Vegeu versions comentades de les primeres transparències a [12P_sols.pdf](problemes/12P_sols.pdf).
+[Transparències de suport](problemes/14P_slides.pdf) - Vegeu versions comentades de les primeres transparències a [14P_sols.pdf](problemes/14P_sols.pdf).
 
 <!--
 
