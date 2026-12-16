@@ -34,7 +34,7 @@ Benvinguts! En aquesta pàgina hi trobareu material relatiu als grups G30 i G50 
 | [5P: CSR 3D](#5p-cinemàtica-del-sòlid-rígid-3d)        | [11P: Teoremes vectorials I](#11p-teoremes-vectorials-i) |
 | [6P: CSR 2D + Cinemàtica de vehicles](#6p-csr-2d--cinemàtica-de-vehicles)                    | [12P: Teoremes vectorials II](#12p-teoremes-vectorials-ii) |
 | [7P: Exercicis globals de cinemàtica](#7p-exercicis-globals-de-cinemàtica) | [14P: Teoremes vectorials III](#14p-teoremes-vectorials-iii) |
-| Examen Parcial: 27 octubre, 11:00   | 15P: Teoremes vectorials IV |
+| Examen Parcial: 27 octubre, 11:00   | [15P: Teoremes vectorials IV](#15p-teoremes-vectorials-iv) |
 
 
 **Aclariment:** Tal com hem numerat les sessions (vegeu "Planificació docent" al [full informatiu](full_informatiu.pdf)), aquest quadrimestre no hi haurà sessions 1P ni 13P, però el contingut del curs és anàleg al de cursos anteriors, amb l'excepció que aquest quadrimestre no fem dinàmica en referències no galileanes.
@@ -166,11 +166,14 @@ Transparències de la teoria [amb notes explicatives](problemes/8P_slides_with_n
 
 [Transparències de suport](problemes/14P_slides.pdf) - Vegeu versions comentades de les primeres transparències a [14P_sols.pdf](problemes/14P_sols.pdf).
 
+
+## 15P: Teoremes vectorials IV
+
+[Enunciats 15P](problemes/15P_enunciats.pdf)
+
+[Solucions 15P](problemes/15P_sols.pdf)
+
 <!--
-
-## 13P: Teoremes vectorials IV
-
-[Solucions 13P](problemes/13P_sols.pdf) - Actualitzat 27 Maig 23:16.
 
 [Transparències de classe](problemes/13P_slides.pdf) - Actualitzat 28 MAIG 22:00.
 
