@@ -161,7 +161,7 @@ Transparències de la teoria [amb notes explicatives](problemes/8P_slides_with_n
 ## 14P: Teoremes vectorials III
 
 
-[Enunciats](problemes/14P_enunciats.pdf) + [Solucions 14P](problemes/14P_sols.pdf)
+[Enunciats](problemes/14P_enunciats.pdf) + [Solucions 14P](problemes/14P_sols.pdf). Nota: començo explicant com es troben els fulls de ruta pel pèndol d'Euler, i com es pot generalitzar el mètode per a cadenes obertes de llargària arbitrària, però la resolució d'aquest pèndol és a [12P_sols.pdf](problemes/12P_sols.pdf).
 
 
 [Transparències de suport](problemes/14P_slides.pdf) - Vegeu versions comentades de les primeres transparències a [14P_sols.pdf](problemes/14P_sols.pdf).
