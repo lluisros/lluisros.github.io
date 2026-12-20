@@ -169,15 +169,9 @@ Transparències de la teoria [amb notes explicatives](problemes/8P_slides_with_n
 
 ## 15P: Teoremes vectorials IV
 
-[Enunciats 15P](problemes/15P_enunciats.pdf)
+[Enunciats 15P](problemes/15P_enunciats.pdf) + [Solucions 15P](problemes/15P_sols.pdf)
 
-[Solucions 15P](problemes/15P_sols.pdf)
-
-<!--
-
-[Transparències de classe](problemes/13P_slides.pdf) - Actualitzat 28 MAIG 22:00.
-
--->
+[Transparències de classe](problemes/15P_slides.pdf)
 
 ## Bibliografia
 
