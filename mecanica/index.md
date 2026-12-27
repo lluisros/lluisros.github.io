@@ -173,6 +173,11 @@ Transparències de la teoria [amb notes explicatives](problemes/8P_slides_with_n
 
 [Transparències de classe](problemes/15P_slides.pdf)
 
+Problemes globals extra, per practicar:
+
+* [PG Gener 2026](Examens/Finals/pglobal_final_gener_2026_sol.pdf)
+* [PG REAVA 2015](Examens/Finals/pglobal_reava_juliol_2015.pdf)
+
 ## Bibliografia
 
 Wikimec:
